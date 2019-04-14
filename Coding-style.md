@@ -5,10 +5,10 @@ IF YOU SEE SOMETHING WRONG FIX IT (smile)
 
 And if you do not agree with something, raise the issue to public opinion.
 
-##PEP 8
+## PEP 8
 We follow all the of PEP 8 standard.
 
-##Imports
+## Imports
 * Sort short to long import lines.
 * Separate to three sections (in this order), in which there are a finer 2 sub-sections of regular import and "from..import" statements:
   * Python standard libs.
@@ -23,7 +23,7 @@ We follow all the of PEP 8 standard.
 from bla import (a,
                  b)  
 ```
-##Long lines
+## Long lines
 * Long functions declarations - every parameter should be in a new line.
 * Don't break a line at a function call, break it after.
 ##Object Naming
