@@ -6,7 +6,7 @@ IF YOU SEE SOMETHING WRONG FIX IT (smile)
 And if you do not agree with something, raise the issue to public opinion.
 
 ## PEP 8
-We follow all the of PEP 8 standard.
+We follow all the of PEP 8 standard. You can check your code with running [flake8](http://flake8.pycqa.org/en/latest/).
 
 ## Imports
 * Sort short to long import lines.
