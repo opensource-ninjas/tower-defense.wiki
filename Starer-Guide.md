@@ -1,4 +1,4 @@
-Hi, and thanks for deciding to contribute to us!
+Hi and thanks for deciding to contribute to us!
 This page should help you out start writing code for us.
 
 ## Coding Style
