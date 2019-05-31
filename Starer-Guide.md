@@ -1,3 +1,6 @@
+# TODO List
+ - Check our code on MacOS.
+
 # Definition of Done
 
 >The **definition of done** is exactly what you think: a list of criteria that has to be met before any work can be considered **done**. _Failure to meet any one of these conditions means the work is not complete_.
