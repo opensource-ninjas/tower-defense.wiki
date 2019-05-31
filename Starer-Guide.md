@@ -16,5 +16,5 @@ For clarity, a task/pull request will not be considered to be complete until all
 * [ ] **Assign your PR to someone** for a code review
 
 **_For [brownie points](https://en.wikipedia.org/wiki/Brownie_points):_**
-* [ ] Add tests for your code (See [** testers guide**](https://github.com/opensource-ninjas/tower-defense/wiki/Testers-Guide)
+* [ ] Add tests for your code (See [**testers guide**](https://github.com/opensource-ninjas/tower-defense/wiki/Testers-Guide)
 
