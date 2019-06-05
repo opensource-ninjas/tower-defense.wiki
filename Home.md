@@ -1,6 +1,6 @@
 Welcome to the tower-defense wiki!
 
-Whether you are a player in need of some help or a developer who wishes to contribute, you can find everything here.
+Whether you are a player or a developer who wishes to contribute to the game, everything you need can be found here.
 
 # For Players
 This is a classic tower defence game, you place towers along the map to stop waves of enemies that try to reach the last tile (red tile on the board).
