@@ -2,7 +2,7 @@ Welcome to the tower-defense wiki!
 
 Whether you are a player or a developer who wishes to contribute to the game, everything you need can be found here.
 
-# For Players
+# For Players:
 This is a classic tower defence game, you place towers along the map to stop waves of enemies that try to reach the last tile (red tile on the board).
 
 You start with 5 lives so pay attention to that, when it reaches 0, you lose !
@@ -22,7 +22,7 @@ Notice that all towers besides the Purple Tower attack the enemies lowering thei
 
 The Purple Tower frezes enemies around it for a few seconds, allowing nearby towers to hit them while they don't move, so use it wisely!
 
-# Developers
+# For Developers:
 ## Important links
 * [Developers Starter Guide](https://github.com/davidginzbourg/tower-defense/wiki/Starer-Guide) - if you're a new developer in this project, check it out.
 * [Coding style](https://github.com/davidginzbourg/tower-defense/wiki/Coding-style)
