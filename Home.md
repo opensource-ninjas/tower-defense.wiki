@@ -7,7 +7,8 @@ This is a classic tower defence game, you place towers along the map to stop wav
 
 You start with 5 lives so pay attention to that, when it reaches 0, you lose !
 
-You start the game with 15 coins and each tower has a fixed cost as follows:
+You also start the game with 15 coins to get you started agains the first wave.
+Here are the towers:
 
 | Tower Name    | Cost         | Damage |
 | ------------- | ------------- |------------- |
