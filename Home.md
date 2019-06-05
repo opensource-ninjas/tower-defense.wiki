@@ -17,7 +17,7 @@ For each enemy you defeat you are rewarded one coin, so make sure not to run out
 
 Notice that all towers besides the Purple Tower attack the enemies lowering their HP.
 
-The Purple Tower freezez enemies around it for a few seconds, allowing nearby towers to hit them whild they don't move, so use it wisely!
+The Purple Tower frezes enemies around it for a few seconds, allowing nearby towers to hit them while they don't move, so use it wisely!
 
 # Developers
 ## Important links
