@@ -18,11 +18,11 @@ Here are the towers:
 |  Green Tower  | 15|3|
 |  Purple Tower  | 20|0|
 
-For each enemy you defeat you are rewarded one coin, so make sure not to run out of money when planning which towers to use.
+For each enemy you defeat you are rewarded with one coin, so make sure not to run out of money when planning which towers to use.
 
 Notice that all towers besides the Purple Tower attack the enemies lowering their HP.
 
-The Purple Tower frezes enemies around it for a few seconds, allowing nearby towers to hit them while they don't move, so use it wisely!
+The Purple Tower frezes the enemies around it for a few seconds, allowing nearby towers to hit them while they don't move, so use it wisely!
 
 # For Developers:
 ## Important links
