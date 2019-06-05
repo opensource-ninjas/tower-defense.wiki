@@ -1,5 +1,5 @@
 Welcome to the tower-defense wiki!
-# Players
+# For Players
 This is a classic tower defence game, you place towers along the map to stop waves of enemies that try to reach the last tile (red tile on the board).
 
 You start with 5 lives so pay attention to that, when it reaches 0, you lose !
