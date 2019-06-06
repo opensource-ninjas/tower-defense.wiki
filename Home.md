@@ -1,6 +1,6 @@
 Welcome to the tower-defense wiki!
-_If you're a developer guide, jump [here](#for-developers)._
-Whether you are a player or a developer who wishes to contribute to the game, everything you need can be found here.
+
+_Developers, jump [here](#for-developers)._
 
 # The Game:
 You are a General assigned to the defend Castle Red. The King gave you 15 coins to plan your defense against the invaders. With that, you place towers along the map to stop waves of enemies that try to reach Castle Red and destroy it (Castle Red is the red tile on the board).
