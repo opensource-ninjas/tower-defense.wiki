@@ -29,3 +29,4 @@ Each round starts with a random map from a specific set of maps. Good luck Gener
 * [Developers Starter Guide](Developers-Starer-Guide) - if you're a new developer in this project, check it out.
 * [Coding style](Coding-style)
 * [Testers Guide](Testers-Guide) - if you want to help test this project and find cool new bugs.
+* [Contribution Checklist](Contribution-Checklist) - a must for anyone that wants to contribute.
