@@ -11,3 +11,6 @@ Working on Python projects sometimes requires you to usually install packages, a
 Here are a few links to help you get started:
 [Virtualenv Doc site](https://virtualenv.pypa.io/en/latest/installation/)
 [Virtualenv Wrapper](https://virtualenvwrapper.readthedocs.io/en/latest/) - this adds very convenient commands that help you out with setting up virtual envs quickly.
+
+## Contributing
+If you're about to create a PR on our project, please go over the [Contribution Checklist](Contribution-Checklist) first before submitting a PR.
