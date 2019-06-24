@@ -13,4 +13,4 @@ Here are a few links to help you get started:
 [Virtualenv Wrapper](https://virtualenvwrapper.readthedocs.io/en/latest/) - this adds very convenient commands that help you out with setting up virtual envs quickly.
 
 ## Contributing
-If you're about to create a PR on our project, please go over the [Contribution Checklist](Contribution-Checklist) first before submitting a PR.
+If you're about contributing to our project, please go over the [Contribution Checklist](Contribution-Checklist).
