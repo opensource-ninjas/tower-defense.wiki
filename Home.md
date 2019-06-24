@@ -26,6 +26,6 @@ Each round starts with a random map from a specific set of maps. Good luck Gener
 
 # For Developers:
 ## Important links
-* [Developers Starter Guide](Starer-Guide) - if you're a new developer in this project, check it out.
+* [Developers Starter Guide](Developers-Starer-Guide) - if you're a new developer in this project, check it out.
 * [Coding style](Coding-style)
 * [Testers Guide](Testers-Guide) - if you want to help test this project and find cool new bugs.
