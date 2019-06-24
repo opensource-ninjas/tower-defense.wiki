@@ -1,7 +1,7 @@
 Intro
 Why should we care about code styles? Isn’t it enough that our code works? Well, there are a couple of reasons to care about our code styles. The first is consistency. Any large code base with multiple team members should look as if only one programmer wrote it. If a team agrees on a given style it can help keep the code consistent. Our brains are designed to identify patterns. We can reduce the noise level in our code by establishing patterns: fanatical consistency with whitespace, variable naming, and other syntax conventions. These patterns allow us to work more quickly, and to more clearly identify our intent. Suddenly problems stand out and we can rapidly address them. So if everyone follows the same styles this helps keep source control changes to a minimum and easy to read.
 
-IF YOU SEE SOMETHING WRONG FIX IT (smile)
+IF YOU SEE SOMETHING WRONG FIX IT :)
 
 And if you do not agree with something, raise the issue to public opinion.
 
